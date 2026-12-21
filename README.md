@@ -19,7 +19,7 @@ O GitHub é o site online como um armazenamento e rede social
 - Pode trabalhar em equipe no mesmo projeto
 - Serve como um backup seguro dos seus programas
 
-🐍 O QUE É PYTHON
+ O QUE É PYTHON
  
 Python é uma linguagem de programação de alto nível, criada para ser simples, legível e versátil. Ela se aproxima muito da linguagem humana, o que facilita bastante o aprendizado, e pode ser usada para desenvolver programas, automações, sites, inteligência artificial, análise de dados, jogos e muito mais!
  
