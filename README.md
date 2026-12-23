@@ -55,3 +55,96 @@ while True:
         break
     else:
         print('Opção inválida!')
+
+🐬 GUIA COMPLETO DE MYSQL PARA INICIANTES
+📌 O QUE É O MYSQL?
+MySQL é um Sistema de Gerenciamento de Banco de Dados Relacional (SGBDR).
+ 
+- 🗄️ Banco de dados: É onde guardamos informações — como uma pasta cheia de cadernos
+- 📋 Relacional: Os dados podem se conectar entre si (ex: um cliente tem vários pedidos)
+- ✅ É gratuito, muito usado no mundo inteiro e funciona com quase todas as linguagens
+ 
+🏗️ CONCEITOS BÁSICOS — ENTENDA A HIERARQUIA
+plaintext
+SERVIDOR
+└── BANCO DE DADOS (banco_de_loja)
+    └── TABELA (clientes)
+        ├── COLUNAS (id, nome, email, idade)
+        └── LINHAS/DADOS (1, "Maria", "maria@email.com", 28)
+ 
+- Servidor: O programa que roda o MySQL (pode estar no seu PC ou na nuvem)
+- Banco de Dados: Um "arquivo" que guarda tudo sobre um assunto específico
+- Tabela: Uma "planilha" dentro do banco — cada tabela guarda um tipo de coisa
+- Coluna: Cada tipo de informação (nome, idade, CPF...)
+- Linha: Cada registro, cada entrada de dados
+ 
+ 
+📝 OS 4 COMANDOS PRINCIPAIS — "CRUD"
+ 
+Esses 4 comandos fazem TUDO o que precisamos com dados:
+ 
+✅ C — CREATE (Criar/Inserir dados)
+ 
+sql
+  
+INSERT INTO clientes (nome, idade) VALUES ('Carlos', 25);
+ 
+ 
+Coloca uma informação nova na tabela
+ 
+📖 R — READ (Ler/Consultar dados)
+ 
+sql
+  
+SELECT * FROM clientes;
+SELECT nome, idade FROM clientes WHERE idade > 18;
+ 
+Busca e mostra as informações que você quer
+ 
+✏️ U — UPDATE (Editar/Atualizar dados)
+ 
+sql
+  
+UPDATE clientes SET idade = 26 WHERE id = 1;
+ 
+ 
+Altera uma informação que já existe
+⚠️ SEMPRE use  WHERE ! Sem ele, você altera TODOS os registros!
+ 
+🗑️ D — DELETE (Apagar dados)
+ 
+sql
+  
+DELETE FROM clientes WHERE id = 1;
+ 
+Remove uma informação
+⚠️ CUIDADO! Apagou, sumiu! Sempre use  WHERE !
+ 
+ 
+ 
+🔧 COMANDOS AUXILIARES IMPORTANTES
+Criar um banco novo
+sql
+CREATE DATABASE bancoteste;
+Escolher qual banco usar
+sql
+USE bancoteste;
+ 
+Criar uma tabela
+sql
+CREATE TABLE pessoas (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR(50),
+    idade INT
+); 
+Ver todas as tabelas 
+sql  
+SHOW TABLES; 
+Apagar um banco ou tabela
+sql  
+DROP DATABASE bancoteste;
+DROP TABLE pessoas;
+
+📊 TIPOS DE DADOS MAIS USADOS
+ 
+| Tipo | Para que serve | Exemplo
