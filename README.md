@@ -145,7 +145,6 @@ sql
 DROP DATABASE bancoteste;
 DROP TABLE pessoas;
 
-FIM
  
  Programação — Resumo Geral
  
@@ -181,29 +180,23 @@ São as "línguas" que usamos para conversar com o computador. Cada uma tem um p
 - Back-end: é a "parte es
 
 MYSQL codes
-
 🐬 3 Códigos MySQL
  
-1️⃣ Criar um banco de dados
- 
+1️⃣ criar um banco de dados
 sql
-  
+ 
 CREATE DATABASE cadastro;
- 
  
 2️⃣ Criar uma tabela
- 
 sql
-  
+ 
 CREATE TABLE pessoas (
     id INT PRIMARY KEY AUTO_INCREMENT,
     nome VARCHAR(50),
     idade INT
 );
- 
  
 3️⃣ Inserir um dado
- 
 sql
   
 INSERT INTO pessoas (nome, idade) VALUES ('Carlos', 22);
