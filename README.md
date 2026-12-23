@@ -56,15 +56,15 @@ while True:
     else:
         print('Opção inválida!')
 
-🐬 GUIA COMPLETO DE MYSQL PARA INICIANTES
-📌 O QUE É O MYSQL?
+ GUIA COMPLETO DE MYSQL PARA INICIANTES
+ O QUE É O MYSQL?
 MySQL é um Sistema de Gerenciamento de Banco de Dados Relacional (SGBDR).
  
-- 🗄️ Banco de dados: É onde guardamos informações — como uma pasta cheia de cadernos
-- 📋 Relacional: Os dados podem se conectar entre si (ex: um cliente tem vários pedidos)
-- ✅ É gratuito, muito usado no mundo inteiro e funciona com quase todas as linguagens
+-  Banco de dados: É onde guardamos informações — como uma pasta cheia de cadernos
+-  Relacional: Os dados podem se conectar entre si (ex: um cliente tem vários pedidos)
+-  É gratuito, muito usado no mundo inteiro e funciona com quase todas as linguagens
  
-🏗️ CONCEITOS BÁSICOS — ENTENDA A HIERARQUIA
+ CONCEITOS BÁSICOS — ENTENDA A HIERARQUIA
 plaintext
 SERVIDOR
 └── BANCO DE DADOS (banco_de_loja)
@@ -79,11 +79,11 @@ SERVIDOR
 - Linha: Cada registro, cada entrada de dados
  
  
-📝 OS 4 COMANDOS PRINCIPAIS — "CRUD"
+ OS 4 COMANDOS PRINCIPAIS — "CRUD"
  
 Esses 4 comandos fazem TUDO o que precisamos com dados:
  
-✅ C — CREATE (Criar/Inserir dados)
+ C — CREATE (Criar/Inserir dados)
  
 sql
   
@@ -92,7 +92,7 @@ INSERT INTO clientes (nome, idade) VALUES ('Carlos', 25);
  
 Coloca uma informação nova na tabela
  
-📖 R — READ (Ler/Consultar dados)
+ R — READ (Ler/Consultar dados)
  
 sql
   
@@ -101,7 +101,7 @@ SELECT nome, idade FROM clientes WHERE idade > 18;
  
 Busca e mostra as informações que você quer
  
-✏️ U — UPDATE (Editar/Atualizar dados)
+ U — UPDATE (Editar/Atualizar dados)
  
 sql
   
@@ -109,20 +109,20 @@ UPDATE clientes SET idade = 26 WHERE id = 1;
  
  
 Altera uma informação que já existe
-⚠️ SEMPRE use  WHERE ! Sem ele, você altera TODOS os registros!
+ SEMPRE use  WHERE ! Sem ele, você altera TODOS os registros!
  
-🗑️ D — DELETE (Apagar dados)
+ D — DELETE (Apagar dados)
  
 sql
   
 DELETE FROM clientes WHERE id = 1;
  
 Remove uma informação
-⚠️ CUIDADO! Apagou, sumiu! Sempre use  WHERE !
+ CUIDADO! Apagou, sumiu! Sempre use  WHERE !
  
  
  
-🔧 COMANDOS AUXILIARES IMPORTANTES
+ COMANDOS AUXILIARES IMPORTANTES
 Criar um banco novo
 sql
 CREATE DATABASE bancoteste;
@@ -145,6 +145,6 @@ sql
 DROP DATABASE bancoteste;
 DROP TABLE pessoas;
 
-📊 TIPOS DE DADOS MAIS USADOS
+ TIPOS DE DADOS MAIS USADOS
  
 | Tipo | Para que serve | Exemplo
