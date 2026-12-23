@@ -179,3 +179,5 @@ São as "línguas" que usamos para conversar com o computador. Cada uma tem um p
  
 - Front-end: é a parte que o usuário vê e interage (cores, botões, telas)
 - Back-end: é a "parte es
+
+MYSQL codes
