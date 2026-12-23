@@ -147,13 +147,13 @@ DROP TABLE pessoas;
 
 FIM
  
-💻 Programação — Resumo Geral
+ Programação — Resumo Geral
  
-📌 O que é programação?
+ O que é programação?
  
 Programação é o processo de criar conjuntos de instruções (código) para que um computador, celular ou máquina consiga executar tarefas. O programador transforma um problema real em um algoritmo, que é uma sequência lógica de passos para chegar a uma solução.
  
-🗣️ Linguagens de programação
+ Linguagens de programação
  
 São as "línguas" que usamos para conversar com o computador. Cada uma tem um propósito:
  
@@ -163,7 +163,7 @@ São as "línguas" que usamos para conversar com o computador. Cada uma tem um p
 - C / C++: jogos, sistemas operacionais, programas de alto desempenho
 - PHP: desenvolvimento web back-end
  
-🧱 Conceitos básicos comuns a TODAS as linguagens:
+ Conceitos básicos comuns a TODAS as linguagens:
  
 1. Variáveis: espaços para guardar informações (números, textos, valores verdadeiro/falso)
 2. Estruturas condicionais:  if  /  else  — o programa toma decisões dependendo da situação
@@ -171,11 +171,11 @@ São as "línguas" que usamos para conversar com o computador. Cada uma tem um p
 4. Funções: blocos de código criados para serem reutilizados em várias partes do programa
 5. Vetores/Listas: servem para guardar vários valores de uma vez
  
-🗄️ Banco de Dados
+ Banco de Dados
  
 É onde guardamos as informações de forma permanente. Os SGBDs (Sistemas de Gerenciamento de Banco de Dados) podem ser relacionais (MySQL, PostgreSQL) ou não relacionais (MongoDB).
- 
-🎨 Front-end e Back-end
+
+  Front-end e Back-end
  
 - Front-end: é a parte que o usuário vê e interage (cores, botões, telas)
 - Back-end: é a "parte es
